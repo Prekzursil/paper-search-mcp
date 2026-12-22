@@ -33,7 +33,7 @@ dependencies = [
     "requests",
     "feedparser",
     "fastmcp",
-    "pypdf>=6.21.4,<7",
+    "pypdf>=6.21.4,<8",
     "mcp[cli]>=1.6.0,<2",
     "beautifulsoup4>=4.12.0",
     "lxml>=4.9.0",
